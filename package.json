@@ -2,7 +2,7 @@
   "name": "mp",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://ingapirogova.github.io/mp/",
+  "homepage": "https://ingapirogova.github.io/mp-work/",
   "dependencies": {
     "@babel/core": "^7.22.1",
     "@babel/preset-env": "^7.22.4",
